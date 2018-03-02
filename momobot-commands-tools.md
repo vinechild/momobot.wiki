@@ -16,6 +16,9 @@ m!smooch<br>
 m!mira<br>
 m!sahil<br>
 m!huian<br>
+m!cats<br>
+m!traps<br>
+m!tomo<br>
 m!pizzapasta<br>
 m!whatislove<br>
 m!life<br>
@@ -23,9 +26,6 @@ m!life<br>
 **Prompts**<br>
 i love momo<br>
 you know, like, nya?<br>
-traps<br>
-cats<br>
-tomo<br>
 i want to kiss momo<br>
 momo, dab for me<br>
 momo, are you gay?<br>
