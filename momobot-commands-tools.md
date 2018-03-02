@@ -1,10 +1,10 @@
-## All Momoko Mimi Bot Commands and Tools
-_Note: Commands are not case sensitive! Go wild on your caps if you want to._
+## All Momoko Mimi Bot Commands and Tools<br>
+_Note: Commands are not case sensitive! Go wild on your caps if you want to._<br>
 
-**General Commands**
-m!ping
-m!foo
-m!cute
+**General Commands**<br>
+m!ping<br>
+m!foo<br>
+m!cute<br>
 m!stone
 m!harper
 m!nico
